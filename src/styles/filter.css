@@ -1,0 +1,20 @@
+.filter {
+    text-align: center;
+    margin: 1.2rem 0;
+  }
+  
+  .filter button {
+    margin: 0.3rem;
+    padding: 0.6rem 1rem;
+    border: none;
+    background-color: #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s ease;
+  }
+  
+  .filter button:hover {
+    background-color: #bbb;
+  }
+  
